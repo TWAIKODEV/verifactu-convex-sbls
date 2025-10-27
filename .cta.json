@@ -1,0 +1,20 @@
+{
+  "projectName": "tanconv",
+  "mode": "file-router",
+  "typescript": true,
+  "tailwind": true,
+  "packageManager": "bun",
+  "git": true,
+  "version": 1,
+  "framework": "react-cra",
+  "chosenAddOns": [
+    "biome",
+    "start",
+    "convex",
+    "form",
+    "sentry",
+    "store",
+    "table",
+    "tanstack-query"
+  ]
+}
